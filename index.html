@@ -9,51 +9,120 @@
 <title>ChorePath privacy policy · X-SPEED Studio</title>
 <style>
 *{box-sizing:border-box}
-html{background:#fcfaf3;color:#193329;font:100%/1.65 'Segoe UI',system-ui,sans-serif}
-body{margin:0 auto;width:min(90%,46rem);padding:clamp(1.6rem,6vw,4.2rem) 0;overflow-wrap:anywhere}
-a{color:#14563c;font-weight:600;text-underline-offset:.2em;overflow-wrap:anywhere}
-a:focus-visible,button:focus-visible,input:focus-visible{outline:3px solid #a34916;outline-offset:3px}
-a:hover{text-decoration-thickness:2px}
-header{display:flex;align-items:center;gap:.95rem;font-weight:700;color:#1c523a}
-header img{width:3.25rem;height:3.25rem;border-radius:22%}
-h1,h2{line-height:1.13;color:#144f36;font-family:Georgia,serif;letter-spacing:-.02em}
-h1{font-size:min(16vw,clamp(2rem,7.5vw,3.55rem));margin:.65em 0 .2em;text-wrap:balance}
-h2{font-size:clamp(1.4rem,4.5vw,1.8rem);margin:1.45em 0 .42em}
-p{margin:.65em 0 1em}li{margin:0 0 .75rem}ul{padding:0 0 0 1.15rem}li::marker{color:#2e7349}
-.meta{color:#466053;margin:0 0 1rem;overflow-wrap:anywhere;text-wrap:pretty}
-.meta bdi{display:inline-block;max-width:100%}
-.summary{font-size:1.1rem;background:#e8f0e2;border-radius:.9rem;padding:1.1rem min(5vw,1.4rem);margin:1.7rem 0 2.2rem}
-.summary p{margin:0}
-footer{border-top:1px solid #c9d6c6;margin-top:2.4rem;padding-top:1.2rem}
-@media print{body{width:100%;padding:0}h2{break-after:avoid}a{text-decoration:none}footer{display:none}}
+html{font:100%/1.65 "Segoe UI",system-ui,sans-serif;color:#193329;background:#fcfaf3;scroll-padding-block:1.2rem}
+body{margin:auto;width:min(89%,63rem);padding:clamp(1.25rem,3.7vw,3rem) 0 2rem;overflow-wrap:anywhere}
+header{display:flex;gap:.85rem;align-items:center;color:#144f36;font-weight:700;font-size:1.08rem}
+header img{width:48px;height:48px;border-radius:22%;flex:none}
+a{color:#14563c;font-weight:600;text-underline-offset:.23em;text-decoration-thickness:1px;cursor:pointer}
+a:hover{text-decoration-thickness:2px;color:#0c3927}
+a:active{color:#6b391c;text-decoration-thickness:3px}
+:focus-visible{outline:3px solid #a34916;outline-offset:3px}
+h1,h2{font-family:Georgia,"Times New Roman",serif;line-height:1.14;letter-spacing:-.025em;color:#144f36;text-wrap:balance}
+h1{font-size:clamp(2.15rem,6.2vw,4rem);margin:.55em 0 .16em}
+h2{font-size:clamp(1.55rem,3.2vw,2rem);margin:0 0 .6em}
+h3{font-size:1.08rem;line-height:1.35;margin:1.4rem 0 .42rem}
+p{margin:0 0 1rem;text-wrap:pretty}
+.date,footer{color:#466053}
+.intro p{max-width:43rem}
+.answer{font-size:clamp(1.13rem,2.1vw,1.34rem);line-height:1.5;margin:1.5rem 0 1.15rem}
+.risk{border-inline-start:4px solid #9a501d;padding:.25rem 0 .25rem min(1.1rem,4vw);margin:0 0 1.85rem}
+.risk strong{color:#824016}
+.reading{display:grid;grid-template-columns:minmax(0,14rem) minmax(0,42rem);justify-content:space-between;gap:clamp(2rem,6vw,6rem);border-top:1px solid #bccfc1}
+nav{align-self:start;padding:1.6rem 0 0}
+nav a,footer a{display:flex;align-items:center;width:fit-content;max-width:100%;min-height:44px;line-height:1.35;padding:.48rem 0}
+nav a{gap:.65rem}
+article{min-width:0}
+section{padding:2rem 0}
+section+section,footer{border-top:1px solid #c8d6ca}
+section>:last-child{margin-bottom:0}
+ul{padding-left:1.25rem;margin:0 0 1rem}
+li{padding-left:.2rem;margin:.5rem 0}
+li::marker{color:#2e7349}
+.path{font-weight:600;color:#14563c;margin-bottom:.45rem}
+footer{display:flex;justify-content:space-between;gap:.4rem 1rem;align-items:center;flex-wrap:wrap;padding-top:1rem}
+@media(min-height:32rem){nav{position:sticky;top:.35rem}}
+@media(max-width:820px){
+  body{max-width:42rem}
+  .reading{display:block}
+  nav{padding:.5rem 0;display:flex;flex-wrap:wrap;gap:0 1.3rem;position:static;border-bottom:1px solid #c8d6ca}
+  section{padding-block:1.65rem}
+}
+@media(max-width:480px){
+  header img{width:40px;height:40px}
+  .answer{margin:1.2rem 0 1rem}
+  .risk{margin-bottom:1.4rem}
+  nav{gap:0 1rem}
+}
+@media print{body{width:100%;padding:0}.reading{display:block}section{padding:1rem 0}h2,h3,.path{break-after:avoid}a{text-decoration:none}nav,footer a{display:none}p{orphans:3;widows:3}}
 </style>
 </head>
 <body id="top">
 <header><img width="52" height="52" src="data:image/png;base64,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" alt="">ChorePath for Android</header>
 <main>
-<h1>ChorePath privacy policy</h1>
-<p class="meta">Effective 19 December 2026 · Published by <bdi>X-SPEED Studio</bdi> for Android (<bdi>to.anas.chorepath</bdi>)</p>
-<div class="summary"><p>ChorePath stores your household plan on this device. The developer does not collect your plan. Only share a checklist or save a backup in a place you trust.</p></div>
-<h2>Your information</h2>
-<p>ChorePath works without an account. It stores your routines, step names, links, work and wait estimates, dates, completed steps, current session, days off, household names, availability, assigned steps, daily work totals, preferences and recent history in private app storage on your phone or tablet. Android 13 and later manage the app language in system settings. Older versions of Android keep this preference in ChorePath’s private storage.</p>
-<p>There is no ChorePath server, analytics service, advertising service or payment system. The app does not request internet access. It excludes local plan data from automatic Android cloud backup and device transfer. Device behavior can vary by Android version and manufacturer. To keep your plan when changing devices, create a backup before removing the app.</p>
-<h2>Optional notifications and shortcuts</h2>
-<p>If you enable daily reminders or wait alerts, Android may ask for notification permission. ChorePath schedules them locally. Notifications say a chore is ready or a wait has ended. They omit routine and step names. Android and your device settings control when and where they appear. You can turn either type off in ChorePath or manage notifications in Android settings.</p>
-<p>If you request a home screen shortcut, Android shares the app identity, shortcut label, icon and launch action with your launcher. The shortcut carries no checklist or progress.</p>
-<h2>Files you choose to send, save or open</h2>
-<p>An unchecked text checklist includes the routine name, step names, order, timing, repeat rule and links between steps. It omits completion information and history. You choose the receiving app or save location.</p>
-<p>When you share a household plan, the text can include names, tasks, timings and waits. Choose one person to share only their part. Review the text before sending it. There is no message or contact lookup.</p>
-<p>A <strong>backup contains private information</strong>. It includes your routines, progress, active session, waits, days off, household names, assignments, availability, daily work totals, plan settings and recent history, which may mention deleted routines. The JSON file is <strong>unencrypted</strong>. Anyone who can open the file can read it. Choose a private location.</p>
-<p>ChorePath uses Android’s document picker to access files you select. A receiving app or storage provider may keep, upload or share a copy under its own terms. ChorePath cannot remove those copies for you.</p>
-<p>When you choose a backup, ChorePath checks it and shows a preview. Confirming replacement overwrites your local plan, settings and history. Restore clears local undo records and leaves daily reminders and wait alerts off. The backup excludes undo records and the device’s language choice.</p>
-<h2>Retention and deletion</h2>
-<p>Your plan stays until you change, replace or delete it. History keeps up to 250 recent changes. Up to 20 changes can include a copy of the previous plan for undo. A deleted routine may remain in history or these copies. Undo can retain assignment IDs and daily minutes. It excludes the household roster and does not restore removed people.</p>
-<ul><li><strong>History → History options → Clear history</strong> removes the log, the totals shown in History and Week, and undo copies. Your current routines and progress stay in place. The plan keeps the most recent day of work minutes per person to calculate remaining time. These minutes can appear in a later backup. Recording household work on a new day replaces the previous day’s minutes. Removing someone clears their minutes from the current plan.</li><li><strong>Settings → Privacy and data → Delete all local data</strong> removes routines, progress, history, days off, household details and plan preferences. It stops both notification types and leaves your app language unchanged.</li><li>Clearing app storage or uninstalling ChorePath removes local plan records. Delete any exported checklists and backup files separately.</li></ul>
-<h2>Contact and changes</h2>
-<p>For privacy questions, email <a href="mailto:support@anas.to">support@anas.to</a>. When you email X-SPEED Studio, the developer receives your email address and the message you send so they can reply. You can describe a problem without sending a backup or anyone’s household information.</p>
-<p>GitHub Pages hosts this page. When you visit it in a browser, GitHub may process technical information such as your IP address under its <a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement" rel="noreferrer">privacy statement</a>. The page uses no analytics or tracking scripts. Opening the page sends no plan data.</p>
-<p>X-SPEED Studio will update this notice and its effective date if the app’s handling of information changes.</p>
+<div class="intro">
+<h1>Privacy policy</h1>
+<p class="date">X-SPEED Studio · Effective <time datetime="2026-12-19">19 December 2026</time></p>
+<p class="answer">ChorePath keeps your household plan on your phone or tablet. You can use it without an account. X-SPEED Studio does not collect your plan.</p>
+<p class="risk"><strong>Backups are unencrypted.</strong> Anyone who can open a backup can read the names, chores and history inside. Save it somewhere private.</p>
+</div>
+<div class="reading">
+<nav aria-label="Privacy topics">
+<a href="#delete">Delete your data</a>
+<a href="#backups">Backups</a>
+<a href="#sharing">Sharing</a>
+<a href="#storage">On your device</a>
+<a href="#reminders">Reminders</a>
+<a href="#contact">Contact</a>
+</nav>
+<article aria-label="ChorePath privacy details">
+<section id="delete" tabindex="-1">
+<h2>Delete your data</h2>
+<p class="path">Settings → Privacy and data → Delete all local data</p>
+<p>This removes routines, progress, history, days off, household details and plan preferences. It stops daily reminders and wait alerts. Your language choice stays the same.</p>
+<p>Clearing app storage or uninstalling ChorePath also removes the local plan. <strong>Delete exported checklists and backups separately.</strong> The app cannot erase copies in other apps or storage services.</p>
+<h3>Clear just the history</h3>
+<p class="path">History → History options → Clear history</p>
+<p>This clears the log, the totals in History and Week, and the copies used for Undo. You keep your routines and current progress.</p>
+<p>To calculate remaining time, the plan keeps each person’s minutes from the most recent day of work. Those minutes can appear in a backup. Recording household work on a new day replaces the previous day’s minutes. Removing a person clears their minutes from the current plan.</p>
+</section>
+<section id="backups" tabindex="-1">
+<h2>Backups and restores</h2>
+<p>Changing phones? Save a backup before removing ChorePath. The app excludes plan data from automatic Android cloud backups and device transfers. How Android handles these settings can vary by version and device maker.</p>
+<p>The unencrypted JSON file contains your routines, progress, active session, waits, days off, household names, assignments, availability, daily work totals and plan settings. It also includes recent history, which may still mention deleted routines. It leaves out undo records and your device’s language choice.</p>
+<p>When you select a file, ChorePath checks it and shows a preview. <strong>Confirming a restore replaces your plan, settings and history.</strong> It clears undo records and leaves daily reminders and wait alerts off.</p>
+</section>
+<section id="sharing" tabindex="-1">
+<h2>What you share</h2>
+<p><strong>A routine checklist</strong> shows unchecked steps in plain text. It includes the routine name, step names, order, timing, repeat rule and links between steps. It leaves out your progress and history.</p>
+<p><strong>A household plan</strong> can include names, tasks, times and waits. To share only one person’s part, choose that person. Check the text before you send it, especially if it names other members of your household.</p>
+<p>ChorePath does not look up contacts or messages. Choose an app or save location you trust. ChorePath uses Android’s document picker to access files you select. The receiving app or storage provider may keep, upload or share a copy under its own terms.</p>
+</section>
+<section id="storage" tabindex="-1">
+<h2>What stays on your device</h2>
+<p>Your plan stays on your device until you change, replace or delete it. ChorePath keeps the following information in the app’s private storage.</p>
+<ul>
+<li>Routines, step names and links, work and wait estimates, dates, completed steps, your current session and days off.</li>
+<li>Household names, availability, assigned steps and daily work totals.</li>
+<li>Preferences and recent history. Android 13 and later manage the app language in system settings. Earlier versions keep it in ChorePath’s private storage.</li>
+</ul>
+<p>History holds up to 250 recent changes. Up to 20 changes can include a copy of the previous plan for Undo. A deleted routine may remain in either place. Undo can keep assignment IDs and daily minutes. It leaves out the household roster and cannot bring back a removed person.</p>
+<p>ChorePath does not request internet access. It runs without a server, analytics, ads or a payment system.</p>
+</section>
+<section id="reminders" tabindex="-1">
+<h2>Reminders and shortcuts</h2>
+<p>If you turn on daily reminders or wait alerts, Android may ask for notification permission. ChorePath schedules them on your device. A notification says a chore is ready or a wait has ended. It leaves out routine and step names.</p>
+<p>Android and your device settings control when and where notifications appear. You can switch either type off in ChorePath or manage notifications in Android settings.</p>
+<p>If you request a home screen shortcut, Android gives your launcher the app identity, label, icon and launch action. The shortcut contains no checklist or progress.</p>
+</section>
+<section id="contact" tabindex="-1">
+<h2>Contact X-SPEED Studio</h2>
+<p>Send privacy questions to <a href="mailto:support@anas.to">support@anas.to</a>. We receive your email address and message so we can reply. You can describe the issue without sending a backup or anyone’s household details.</p>
+<p>GitHub Pages hosts this page. When you visit, GitHub may process technical information such as your IP address under its <a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement" rel="noreferrer">privacy statement</a>. This page has no analytics or tracking scripts. Opening it sends no plan data.</p>
+<p>X-SPEED Studio will update this policy and its effective date if the way ChorePath handles information changes.</p>
+</section>
+</article>
+</div>
 </main>
-<footer><a href="#top">Back to top ↑</a></footer>
+<footer><span>ChorePath for Android · <bdi>to.anas.chorepath</bdi></span><a href="#top">Back to top</a></footer>
 </body>
 </html>
